@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.1",
+  "collection_note": "Fictional example. Keep source text separate from interpretation.",
+  "items": {
+    "DEMO0001": {
+      "topic_relevance": "direct",
+      "library_note_zh": "示例：说明这篇文献为何适合放在主题素材库中，不代表系统综述纳入决定。",
+      "figures": {
+        "status": "candidate_unreviewed",
+        "page": 1,
+        "printed_page": "1",
+        "classification": "conceptual_framework",
+        "caption": "Figure 1. Fictional conceptual framework.",
+        "source_attachment_key": "DEMOFILE1",
+        "note_zh": "记录图中变量的关系和图示结构；先核对原页再作评价。"
+      },
+      "methods": {
+        "status": "candidate_unreviewed",
+        "page": 1,
+        "section": "Methods",
+        "quote": "Fictional excerpt copied from the synthetic demonstration PDF.",
+        "source_attachment_key": "DEMOFILE1",
+        "note_zh": "用中文说明原文实际采用的方法，不外推到其他研究。"
+      },
+      "results": {
+        "status": "candidate_unreviewed",
+        "page": 1,
+        "quote": "Fictional result excerpt from the synthetic demonstration PDF.",
+        "source_attachment_key": "DEMOFILE1",
+        "note_zh": "记录原文报告的结论和对应位置。"
+      },
+      "tables": [
+        {
+          "page": 1,
+          "label": "Table 1",
+          "caption": "Fictional characteristics of the sample.",
+          "status": "candidate_unreviewed",
+          "note_zh": "表题只是候选，需查看表格主体和脚注。"
+        }
+      ],
+      "supplements": {
+        "status": "local_supplement_file_attached",
+        "note_zh": "仅记录本次快照中的附件，不推断其他版本是否存在。"
+      },
+      "topic_notes": [
+        {
+          "category": "Instrument",
+          "label": "Sleep measurement device",
+          "page": 1,
+          "section": "Methods",
+          "quote": "Fictional sensor data were collected and summarized.",
+          "status": "candidate_unreviewed",
+          "note_zh": "示例：记录与主题相关的测量工具，并保留方法页定位。"
+        }
+      ]
+    }
+  }
+}

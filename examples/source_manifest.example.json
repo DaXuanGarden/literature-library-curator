@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.1",
+  "topic": "wearable sleep measurement",
+  "snapshot": {
+    "id": "2026-11-27-example",
+    "retrieved_at": "2026-11-27",
+    "scope_type": "zotero_collection_inventory",
+    "scope": "Synthetic example collection",
+    "collection_key": "EXAMPLE01",
+    "collection_name": "Wearable sleep measurement",
+    "attachment_inventory_complete": true,
+    "coverage_note": "Fictional collection snapshot for documentation"
+  },
+  "collection": {
+    "key": "EXAMPLE01",
+    "name": "Wearable sleep measurement",
+    "retrieved_at": "2026-11-27",
+    "source": "fictional demonstration data"
+  },
+  "query_log": [
+    {
+      "id": "Q1",
+      "source": "zotero_collection_inventory",
+      "query": "EXAMPLE01",
+      "retrieved_at": "2026-11-27",
+      "limit": null,
+      "returned": 1,
+      "coverage_note": "Fictional example only"
+    }
+  ],
+  "items": [
+    {
+      "key": "DEMO0001",
+      "title": "A fictional study of wearable sleep measurement",
+      "authors": ["R. Example", "T. Sample"],
+      "year": "2026",
+      "journal": "Journal of Synthetic Methods",
+      "doi": "10.0000/example.2026.001",
+      "pmid": "",
+      "url": "https://example.org/fictional-paper",
+      "item_type": "journalArticle",
+      "abstract": "Fictional abstract for demonstrating the library builder.",
+      "zotero_link": "zotero://select/library/items/DEMO0001",
+      "collection_keys": ["EXAMPLE01"],
+      "source_ids": ["Q1"],
+      "attachments": [
+        {
+          "key": "DEMOFILE1",
+          "kind": "article_pdf",
+          "title": "fictional-paper.pdf",
+          "path": "fictional-paper.pdf",
+          "mime_type": "application/pdf",
+          "url": ""
+        },
+        {
+          "key": "DEMOSUPP1",
+          "kind": "supplement",
+          "title": "fictional-supplement.pdf",
+          "path": "fictional-supplement.pdf",
+          "mime_type": "application/pdf",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
